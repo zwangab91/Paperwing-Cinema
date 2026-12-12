@@ -1,0 +1,6 @@
+{
+  "name": "梦游天姥吟留别 · Dream of Mount Tianmu",
+  "description": "A 12-minute photorealistic CGI cinematic film adaptation of Li Bai's Tang Dynasty masterpiece with cinematic lighting and real-time traditional Chinese orchestral scoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

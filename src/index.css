@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif-sc: "Noto Serif SC", "Songti SC", "STSong", serif;
+  --font-editorial: "Cormorant Garamond", "Noto Serif SC", Georgia, serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #07080A;
+    color: #F3EFE6;
+    font-family: var(--font-sans);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+}
+
+.font-serif-sc {
+  font-family: var(--font-serif-sc);
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.font-timecode {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.writing-vertical-rl {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Custom cinema range slider */
+input[type="range"].cinema-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+}
+
+input[type="range"].cinema-range::-webkit-slider-runnable-track {
+  height: 3px;
+  border-radius: 9999px;
+  background: rgba(243, 239, 230, 0.22);
+}
+
+input[type="range"].cinema-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 11px;
+  height: 11px;
+  border-radius: 9999px;
+  background: #C8A25A;
+  margin-top: -4px;
+  border: 1.5px solid #07080A;
+}
+
+input[type="range"].cinema-range:focus-visible {
+  outline: 2px solid #C8A25A;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
